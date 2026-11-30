@@ -1,0 +1,6 @@
+{
+  "name": "Architect & Autonomous Sandbox Workspace",
+  "description": "AI Solutions Architect, Virtual Computer Sandbox, and Modular Google APIs Connector Workspace powered by Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
